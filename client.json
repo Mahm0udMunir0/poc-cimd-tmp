@@ -1,0 +1,8 @@
+{
+  "client_id": "https://raw.githubusercontent.com/Mahm0udMunir0/poc-cimd-tmp/main/client.json",
+  "client_name": "PoC Client",
+  "redirect_uris": [
+    "https://oauth-playground.toolsforhumanity.com/callback"
+  ],
+  "token_endpoint_auth_method": "none"
+}
